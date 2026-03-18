@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=3.7" />
+    <link rel="stylesheet" href="style.css?v=3.9" />
 </head>
 <body>
     <nav class="navbar" id="navbar">
@@ -23,13 +23,18 @@
                     <div class="navbar-title-sub">Garcia & Asociados</div>
                 </div>
             </div>
-            <div class="navbar-menu">
-                <a href="#inicio" class="nav-link">Inicio</a>
-                <a href="#servicios" class="nav-link">Servicios</a>
-                <a href="#nosotros" class="nav-link">Nosotros</a>
-                <a href="#contacto" class="nav-link">Contacto</a>
-                <a href="#quiz" class="nav-btn">Consulta Online</a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#inicio" class="nav-link" onclick="closeMenu()">Inicio</a>
+                <a href="#servicios" class="nav-link" onclick="closeMenu()">Servicios</a>
+                <a href="#nosotros" class="nav-link" onclick="closeMenu()">Nosotros</a>
+                <a href="#contacto" class="nav-link" onclick="closeMenu()">Contacto</a>
+                <a href="#quiz" class="nav-btn" onclick="closeMenu()">Consulta Online</a>
             </div>
+            <button class="burger-menu" id="burgerMenu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </nav>
 
@@ -371,6 +376,6 @@
             <path fill="#fff" fill-rule="evenodd" d="M19.3,16c-0.4-0.8-0.7-0.8-1.1-0.8c-0.3,0-0.6,0-0.9,0	s-0.8,0.1-1.3,0.6c-0.4,0.5-1.7,1.6-1.7,4s1.7,4.6,1.9,4.9s3.3,5.3,8.1,7.2c4,1.6,4.8,1.3,5.7,1.2c0.9-0.1,2.8-1.1,3.2-2.3	c0.4-1.1,0.4-2.1,0.3-2.3c-0.1-0.2-0.4-0.3-0.9-0.6s-2.8-1.4-3.2-1.5c-0.4-0.2-0.8-0.2-1.1,0.2c-0.3,0.5-1.2,1.5-1.5,1.9	c-0.3,0.3-0.6,0.4-1,0.1c-0.5-0.2-2-0.7-3.8-2.4c-1.4-1.3-2.4-2.8-2.6-3.3c-0.3-0.5,0-0.7,0.2-1c0.2-0.2,0.5-0.6,0.7-0.8	c0.2-0.3,0.3-0.5,0.5-0.8c0.2-0.3,0.1-0.6,0-0.8C20.6,19.3,19.7,17,19.3,16z" clip-rule="evenodd"></path>
         </svg>
     </a>
-    <script src="script.js?v=3.7"></script>
+    <script src="script.js?v=3.9"></script>
 </body>
 </html>

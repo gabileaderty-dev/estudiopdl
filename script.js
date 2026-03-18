@@ -359,6 +359,23 @@ function initQuiz() {
     }
 }
 
+// Burger Menu Functions
+function toggleMenu() {
+    const burgerMenu = document.getElementById('burgerMenu');
+    const navbarMenu = document.getElementById('navbarMenu');
+    
+    burgerMenu.classList.toggle('active');
+    navbarMenu.classList.toggle('mobile-open');
+}
+
+function closeMenu() {
+    const burgerMenu = document.getElementById('burgerMenu');
+    const navbarMenu = document.getElementById('navbarMenu');
+    
+    burgerMenu.classList.remove('active');
+    navbarMenu.classList.remove('mobile-open');
+}
+
 // Set current year in footer
 document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('year').textContent = new Date().getFullYear();
@@ -376,4 +393,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             });
         }
     });
+});
+
+// Close mobile menu on scroll
+window.addEventListener('scroll', () => {
+    const burgerMenu = document.getElementById('burgerMenu');
+    const navbarMenu = document.getElementById('navbarMenu');
+    if (burgerMenu && burgerMenu.classList.contains('active')) {
+        burgerMenu.classList.remove('active');
+        navbarMenu.classList.remove('mobile-open');
+    }
 });
